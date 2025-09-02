@@ -1,0 +1,18 @@
+TestCaseId,Customer Name,Customer Id,Business Name,Phone Number,Email Id,Billing Address1,Billing Address2,Billing Country,Billing ZipCode,Shipping Address1,Shipping Address2,Shipping ZipCode,Shipping Country,Credit Card Number_1,Credit Card Expiration Date_1,Credit Card CVV_1,Credit Card Nickname_1,Credit Card Expiration Date Edit_1,Terminal ID,Amount,Invoice Number,Billing Country_VT Page,Security CVV,Phone Number VT Page
+TC_01,CUSTOMER_NAME,CUSTOMER_ID,Store,555-555-5555,automation@gmail.com,ABC LANE,USA,US,33145,XYZ LANE,USA,35477,US,4012000098765439,1229,999,Cust1,12/28,123456,50,INV12345,US,999,555-555-5599
+TC_02,CUSTOMER_NAME,CUSTOMER_ID,Showroom,444-444-4444,automation@gmail.com,ABC LANE,USA,US,33145,XYZ LANE,USA,35477,US,4012000098765439,1229,999,Cust1,12/27,123456,50,INV98765,US,999,444-444-4499
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
